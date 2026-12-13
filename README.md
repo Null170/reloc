@@ -18,6 +18,9 @@
 
 ---
 
+> [!NOTE]
+> 本仓库为 **Reukix/Reloc** 的二次修改副本，感谢原作者 [Reukix](https://github.com/Reukix) 及贡献者的开源工作。上游地址：https://github.com/Reukix/Reloc （基线 `0c96a84`）。评审与改动详情见 [FORK.md](./FORK.md)，继续遵循 AGPL-3.0 协议。
+
 ## 停更说明
 
 > [!NOTE]

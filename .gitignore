@@ -26,9 +26,6 @@ xcuserdata/
 # Local test suite
 RelocTests/
 
-# Rust build cache
-Rust/**/target/
-
 # Private Keys, Certificates, Provisioning Profiles & Pairing Records
 Reloc/Resources/MFi/*
 !Reloc/Resources/MFi/.gitkeep

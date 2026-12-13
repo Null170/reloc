@@ -18,6 +18,9 @@
 
 ---
 
+> [!NOTE]
+> This is a modified fork of **Reukix/Reloc**. Thanks to the original author [Reukix](https://github.com/Reukix) and contributors for the open-source work. Upstream: https://github.com/Reukix/Reloc (baseline `0c96a84`). Review and changes are documented in [FORK.md](./FORK.md); it remains licensed under AGPL-3.0.
+
 ## Project Status
 
 > [!NOTE]
